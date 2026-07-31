@@ -1,0 +1,47 @@
+ucloud udts create	charge-type	static	Dynamic,Month,Year
+ucloud udts create	project-id	dynamic
+ucloud udts create	region	dynamic
+ucloud udts create	src-mode	static	bidirectional,full,full+incremental,incremental
+ucloud udts create	src-nwtype	static	dedicated_line,public,user
+ucloud udts create	src-service-type	static	2xlarge,4xlarge,large,medium,small
+ucloud udts create	tgt-nwtype	static	user
+ucloud udts create	type	static	integration,transfer
+ucloud udts create	zone	dynamic
+ucloud udts delete	project-id	dynamic
+ucloud udts delete	region	dynamic
+ucloud udts delete	task-id	dynamic
+ucloud udts delete	type	static	integration,transfer
+ucloud udts describe	project-id	dynamic
+ucloud udts describe	region	dynamic
+ucloud udts describe	task-id	dynamic
+ucloud udts history	project-id	dynamic
+ucloud udts history	region	dynamic
+ucloud udts history	task-id	dynamic
+ucloud udts history	type	static	integration,transfer
+ucloud udts list	project-id	dynamic
+ucloud udts list	region	dynamic
+ucloud udts list	type	static	integration,transfer
+ucloud udts list	zone	dynamic
+ucloud udts precheck	project-id	dynamic
+ucloud udts precheck	region	dynamic
+ucloud udts precheck	src-mode	static	bidirectional,full,full+incremental,incremental
+ucloud udts precheck	src-nwtype	static	dedicated_line,public,user
+ucloud udts precheck	src-service-type	static	2xlarge,4xlarge,large,medium,small
+ucloud udts precheck	tgt-nwtype	static	user
+ucloud udts precheck	type	static	integration,transfer
+ucloud udts precheck-result	project-id	dynamic
+ucloud udts precheck-result	region	dynamic
+ucloud udts precheck-result	task-id	dynamic
+ucloud udts precheck-result	type	static	integration,transfer
+ucloud udts start	project-id	dynamic
+ucloud udts start	region	dynamic
+ucloud udts start	task-id	dynamic
+ucloud udts start	type	static	integration,transfer
+ucloud udts status	project-id	dynamic
+ucloud udts status	region	dynamic
+ucloud udts status	task-id	dynamic
+ucloud udts status	type	static	integration,transfer
+ucloud udts stop	project-id	dynamic
+ucloud udts stop	region	dynamic
+ucloud udts stop	task-id	dynamic
+ucloud udts stop	type	static	integration,transfer
