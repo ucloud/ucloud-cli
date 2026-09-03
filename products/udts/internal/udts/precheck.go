@@ -117,7 +117,7 @@ func newPrecheck(ctx *cli.Context) *cobra.Command {
 
 	// Source TiDB flags (when src-data-type is tidb)
 	req.Source[0].TiDBNode.Host = flags.String("src-tidb-host", "", "Optional. Source TiDB host.")
-	req.Source[0].TiDBNode.Port = flags.Int("src-tidb-port", 4000, "Optional. Source TiDB port.")
+	req.Source[0].TiDBNode.Port = flags.Int("src-tidb-port", 6603, "Optional. Source TiDB port.")
 	req.Source[0].TiDBNode.User = flags.String("src-tidb-user", "", "Optional. Source TiDB username.")
 	req.Source[0].TiDBNode.Password = flags.String("src-tidb-password", "", "Optional. Source TiDB password.")
 	req.Source[0].TiDBNode.Database = flags.String("src-tidb-db", "", "Optional. Source TiDB database name.")
@@ -128,7 +128,7 @@ func newPrecheck(ctx *cli.Context) *cobra.Command {
 
 	req.Target.DataType = flags.String("tgt-data-type", "mysql", "Optional. Target database type.")
 	req.Target.NWType = flags.String("tgt-nwtype", "", "Optional. Target network type (user).")
-	req.Target.BandwidthLimit = flags.String("tgt-bandwidth-limit", "", "Optional. Target bandwidth limit in MB/s.")
+	req.Target.BandwidthLimit = flags.Int("tgt-bandwidth-limit", 0, "Optional. Target bandwidth limit in MB/s.")
 	req.Target.MySQLNode.Host = flags.String("tgt-host", "", "Optional. Target MySQL host.")
 	req.Target.MySQLNode.Port = flags.Int("tgt-port", 3306, "Optional. Target MySQL port.")
 	req.Target.MySQLNode.User = flags.String("tgt-user", "", "Optional. Target MySQL username.")
@@ -158,7 +158,7 @@ func newPrecheck(ctx *cli.Context) *cobra.Command {
 
 	// Target TiDB flags (when tgt-data-type is tidb)
 	req.Target.TiDBNode.Host = flags.String("tgt-tidb-host", "", "Optional. Target TiDB host.")
-	req.Target.TiDBNode.Port = flags.Int("tgt-tidb-port", 4000, "Optional. Target TiDB port.")
+	req.Target.TiDBNode.Port = flags.Int("tgt-tidb-port", 6603, "Optional. Target TiDB port.")
 	req.Target.TiDBNode.User = flags.String("tgt-tidb-user", "", "Optional. Target TiDB username.")
 	req.Target.TiDBNode.Password = flags.String("tgt-tidb-password", "", "Optional. Target TiDB password.")
 	req.Target.TiDBNode.Database = flags.String("tgt-tidb-db", "", "Optional. Target TiDB database name.")

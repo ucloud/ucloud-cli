@@ -53,9 +53,6 @@ func newPrecheckResult(ctx *cli.Context) *cobra.Command {
 	ctx.BindProjectID(cmd, req)
 
 	cmd.MarkFlagRequired(resourceIDFlag)
-	command.SetCompletion(cmd, resourceIDFlag, func() []string {
-		return listTaskIDs(ctx, nil, derefStr(req.Region), derefStr(req.ProjectId))
-	})
 	command.SetFlagValues(cmd, "type", taskTypeValues...)
 
 	return cmd

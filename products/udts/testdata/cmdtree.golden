@@ -44,14 +44,14 @@ ucloud udts create	use=create	short=Create a UDTS task
   flag=src-tidb-db	short=	default=	required=
   flag=src-tidb-host	short=	default=	required=
   flag=src-tidb-password	short=	default=	required=
-  flag=src-tidb-port	short=	default=4000	required=
+  flag=src-tidb-port	short=	default=6603	required=
   flag=src-tidb-subnet-id	short=	default=	required=
   flag=src-tidb-table	short=	default=	required=
   flag=src-tidb-user	short=	default=	required=
   flag=src-tidb-vpc-id	short=	default=	required=
   flag=src-user	short=	default=	required=
   flag=src-vpc-id	short=	default=	required=
-  flag=tgt-bandwidth-limit	short=	default=	required=
+  flag=tgt-bandwidth-limit	short=	default=0	required=
   flag=tgt-data-region	short=	default=	required=
   flag=tgt-data-type	short=	default=mysql	required=
   flag=tgt-host	short=	default=	required=
@@ -78,13 +78,14 @@ ucloud udts create	use=create	short=Create a UDTS task
   flag=tgt-tidb-db	short=	default=	required=
   flag=tgt-tidb-host	short=	default=	required=
   flag=tgt-tidb-password	short=	default=	required=
-  flag=tgt-tidb-port	short=	default=4000	required=
+  flag=tgt-tidb-port	short=	default=6603	required=
   flag=tgt-tidb-subnet-id	short=	default=	required=
   flag=tgt-tidb-user	short=	default=	required=
   flag=tgt-tidb-vpc-id	short=	default=	required=
   flag=tgt-user	short=	default=	required=
   flag=tgt-vpc-id	short=	default=	required=
   flag=type	short=	default=	required=true
+  flag=yes	short=y	default=false	required=
   flag=zone	short=	default=	required=
 ucloud udts delete	use=delete	short=Delete UDTS tasks
   flag=project-id	short=	default=	required=
@@ -150,14 +151,14 @@ ucloud udts precheck	use=precheck	short=Create a precheck task for UDTS migratio
   flag=src-tidb-db	short=	default=	required=
   flag=src-tidb-host	short=	default=	required=
   flag=src-tidb-password	short=	default=	required=
-  flag=src-tidb-port	short=	default=4000	required=
+  flag=src-tidb-port	short=	default=6603	required=
   flag=src-tidb-subnet-id	short=	default=	required=
   flag=src-tidb-table	short=	default=	required=
   flag=src-tidb-user	short=	default=	required=
   flag=src-tidb-vpc-id	short=	default=	required=
   flag=src-user	short=	default=	required=
   flag=src-vpc-id	short=	default=	required=
-  flag=tgt-bandwidth-limit	short=	default=	required=
+  flag=tgt-bandwidth-limit	short=	default=0	required=
   flag=tgt-data-region	short=	default=	required=
   flag=tgt-data-type	short=	default=mysql	required=
   flag=tgt-host	short=	default=	required=
@@ -184,7 +185,7 @@ ucloud udts precheck	use=precheck	short=Create a precheck task for UDTS migratio
   flag=tgt-tidb-db	short=	default=	required=
   flag=tgt-tidb-host	short=	default=	required=
   flag=tgt-tidb-password	short=	default=	required=
-  flag=tgt-tidb-port	short=	default=4000	required=
+  flag=tgt-tidb-port	short=	default=6603	required=
   flag=tgt-tidb-subnet-id	short=	default=	required=
   flag=tgt-tidb-user	short=	default=	required=
   flag=tgt-tidb-vpc-id	short=	default=	required=

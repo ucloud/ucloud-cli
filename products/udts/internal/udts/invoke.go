@@ -33,7 +33,7 @@ type targetMySQLNodeSSLSecurity struct {
 
 // target extends the SDK's Target with the enriched MySQLNode.
 type target struct {
-	BandwidthLimit    *string             `json:"BandwidthLimit,omitempty"`
+	BandwidthLimit    *int                `json:"BandwidthLimit,omitempty"`
 	DataType          *string             `json:"DataType,omitempty"`
 	Mode              *string             `json:"Mode,omitempty"`
 	MySQLNode         *targetMySQLNode    `json:"MySQLNode,omitempty"`

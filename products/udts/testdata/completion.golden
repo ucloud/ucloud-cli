@@ -31,7 +31,6 @@ ucloud udts precheck	tgt-nwtype	static	user
 ucloud udts precheck	type	static	integration,transfer
 ucloud udts precheck-result	project-id	dynamic
 ucloud udts precheck-result	region	dynamic
-ucloud udts precheck-result	task-id	dynamic
 ucloud udts precheck-result	type	static	integration,transfer
 ucloud udts start	project-id	dynamic
 ucloud udts start	region	dynamic
