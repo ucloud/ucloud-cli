@@ -24,6 +24,7 @@ import (
 	"github.com/ucloud/ucloud-cli/products/udisk"
 	"github.com/ucloud/ucloud-cli/products/udns"
 	"github.com/ucloud/ucloud-cli/products/udpn"
+	"github.com/ucloud/ucloud-cli/products/udts"
 	"github.com/ucloud/ucloud-cli/products/ufs"
 	"github.com/ucloud/ucloud-cli/products/ugn"
 	"github.com/ucloud/ucloud-cli/products/uhadoop"
@@ -66,6 +67,7 @@ func registeredProducts() []cli.Product {
 		udisk.New(),
 		udns.New(),
 		udpn.New(),
+		udts.New(),
 		ufs.New(),
 		ugn.New(),
 		uhadoop.New(),
