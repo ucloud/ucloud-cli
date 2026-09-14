@@ -1,6 +1,6 @@
 name: udts
 owners:
-  - immy.bao
+  - immy-bao
 commands:
   - udts
 enabled: true
