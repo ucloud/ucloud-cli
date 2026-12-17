@@ -1,4 +1,4 @@
-[English](./README.md) | 简体中文
+[English](./README.md) | 简体中文 | [贡献指南](./CONTRIBUTING.md#贡献指南)
 ##  UCloud CLI 
 
 ![](./docs/_static/ucloud_cli_demo.gif)
