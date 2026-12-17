@@ -1,6 +1,7 @@
 name: uhost
 owners:
   - calmxkk
+  - doujianli
 commands:
   - uhost
 enabled: true
